@@ -20,11 +20,20 @@
  - **view(.jsp)**    
    : 사용자에게 실제 보여주는 페이지 
 
-
 ***
 
-### 동작 구조
+### 동작 방식
 
-1. 
-![](https://drive.google.com/open?id=0B5AAehzcT506WHQzWDN3SmlHZXc)
+1. user는 **Home Servlet**에 요청을 보낸다   
 
+2. **DoRegister Servlet** : Register page - registerForm.jsp    
+   - 사용자는 form 데이터를 채운 후 request     
+   - request 데이터는 CustomerService의 HashMap 에 저장됨    
+   - 등록 잘 된 경우 ~ registerSuccess.jsp   
+     등록 안 될 경우 ~ error.jsp   
+
+3. **DoLogin Servlet** : Login page - loginForm.jsp를 보여줌   
+   - id, password 데이터를 입력 후 request   
+   - HashMap에서 key로 지정된 id로 customer 객체를 찾은 후 password값을 비교하여 등록되어 있는 지 확인   
+   - 로그인 완료 ~ loginSuccess.jsp   
+     로그인 실패 ~ loginFail.jsp   
