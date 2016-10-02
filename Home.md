@@ -1,4 +1,4 @@
-# Homework1 - make Register/Login Page
+# Homework1 - Make register/login Page
 
 ### To Do
  1. MVC(Model, View, Controller) 구조를 사용
@@ -25,6 +25,6 @@
 
 ### 동작 구조
 
-
+1. 
 
 
